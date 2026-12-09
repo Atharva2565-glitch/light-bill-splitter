@@ -131,6 +131,35 @@ input[type="text"]:focus {
   box-shadow: 0 5px 15px rgba(102, 126, 234, 0.1);
 }
 
+.shop {
+  position: relative;
+}
+
+.shop .name {
+  padding-right: 38px;
+}
+
+.remove-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 26px;
+  height: 26px;
+  border: none;
+  border-radius: 50%;
+  background: #ffe1e1;
+  color: #c62828;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.remove-btn:hover {
+  background: #ff5252;
+  color: white;
+}
+
 @keyframes fadeIn {
   from {
     opacity: 0;
