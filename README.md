@@ -4,7 +4,7 @@ A simple web app that splits an electricity bill fairly among shops or flats, ba
 
 ![Light Bill Splitter](docs/screenshot.png)
 
-**Live demo:** https://atharva2565-glitch.github.io/Light-Bill-Spliter/
+**Live demo:** https://atharva2565-glitch.github.io/light-bill-splitter/
 
 ## Features
 
@@ -32,8 +32,8 @@ Example: total bill ₹1000, Shop A used 30 units, Shop B used 70 units → A pa
 No build step — it's plain HTML, CSS and JavaScript:
 
 ```bash
-git clone https://github.com/Atharva2565-glitch/Light-Bill-Spliter.git
-cd Light-Bill-Spliter
+git clone https://github.com/Atharva2565-glitch/light-bill-splitter.git
+cd light-bill-splitter
 # open index.html in your browser, or serve it:
 python -m http.server 8000
 # then visit http://localhost:8000
